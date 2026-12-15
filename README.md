@@ -1,16 +1,13 @@
-## Hi there 👋
+# Thomas Valérian
 
-<!--
-**tvalerian/tvalerian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingénieur R&D — vision par ordinateur @ **Helixia Robotics** (Lyon).
+Je bosse sur les algos de navigation de nos drones de livraison.
 
-Here are some ideas to get you started:
+### Ce qui me passionne
+- **Stéganographie** — cacher (et retrouver) des messages dans les images. Mon dada depuis des années.
+- Drones & vision embarquée
+- CTF et petits défis le week-end
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Petite manie : je glisse presque toujours un easter egg dans les images que je partage. À bon entendeur.
+
+Me contacter : thomas.valerian@proton.me
