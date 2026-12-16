@@ -4,7 +4,7 @@ Ingénieur R&D — vision par ordinateur @ **Helixia Robotics** (Lyon).
 Je bosse sur les algos de navigation de nos drones de livraison.
 
 ### Ce qui me passionne
-- **Stéganographie** — cacher (et retrouver) des messages dans les images. Mon dada depuis des années.
+- **Stéganographie**. Mon dada depuis des années.
 - Drones & vision embarquée
 - CTF et petits défis le week-end
 
